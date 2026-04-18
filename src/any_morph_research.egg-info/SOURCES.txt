@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+src/any_morph/__init__.py
+src/any_morph/agentic.py
+src/any_morph/runtime.py
+src/any_morph_research.egg-info/PKG-INFO
+src/any_morph_research.egg-info/SOURCES.txt
+src/any_morph_research.egg-info/dependency_links.txt
+src/any_morph_research.egg-info/top_level.txt
