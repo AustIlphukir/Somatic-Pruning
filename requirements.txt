@@ -1,0 +1,8 @@
+numpy>=2.2,<3.0
+jupyterlab>=4.0
+ipykernel>=6.0
+
+# Optional acceleration:
+# Install PyTorch separately for your platform if you want runtime detection
+# to prefer CUDA on NVIDIA systems or MPS on Apple Silicon.
+

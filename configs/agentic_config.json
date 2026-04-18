@@ -1,0 +1,11 @@
+{
+  "backend_preference": "auto",
+  "thinker_enabled": true,
+  "memory_enabled": true,
+  "decoder_mode": "predictive_inverse_dynamics",
+  "pruning_mode": "structured_somatic",
+  "calibration_trials": 12,
+  "decoder_demo_counts": [24, 48, 96],
+  "notes": "Project-level defaults for the synthetic Any-Morph research pipeline."
+}
+
